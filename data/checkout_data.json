@@ -1,0 +1,17 @@
+{
+  "credentials": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "product": {
+    "name": "Sauce Labs Backpack",
+    "price": "$29.99",
+    "add_to_cart_id": "add-to-cart-sauce-labs-backpack"
+  },
+  "buyer": {
+    "first_name": "Roberto",
+    "last_name": "De Ezcurra",
+    "postal_code": "1425"
+  },
+  "expected_confirmation": "Thank you for your order!"
+}
